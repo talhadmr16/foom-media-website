@@ -2,50 +2,58 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<link rel="icon" type="image/png" href="images/favicon.png">
-<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>FOOM MEDIA — Thank you</title>
-<meta name="description" content="A digital screen for your business with 6 videos a month filmed by us. €250 per month.">
+<meta name="description" content="Thanks for your request.">
+<meta name="theme-color" content="#F3EADB">
+<meta property="og:title" content="FOOM MEDIA — Thank you">
+<meta property="og:description" content="Thanks for your request.">
+<meta property="og:image" content="images/hero-street-schedule.jpg">
+<link rel="icon" type="image/png" href="images/favicon.png">
+<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,500..800&amp;family=DM+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
-<style>
-body{margin:0;background:#F3EADB}
-a{color:inherit;text-decoration:none}a:hover{opacity:.85}
-h1,h2,h3{font-family:'Archivo',sans-serif;font-stretch:125%;margin:0;font-weight:700;text-transform:none}
-[style*="Archivo"]{font-stretch:125%}
-h1,h2{color:#7A1F2B}
-[style*="background: #7A1F2B"] h2,[style*="background: #7A1F2B"] h3,[style*="background: #7A1F2B"] h1{color:#FBF5EC}
-footer a:hover{color:#FBF5EC}
-
-p{margin:0}
-input,select,textarea{font:inherit}
-.gridbg{background-image:radial-gradient(#E3D3BA 1.2px,transparent 1.2px);background-size:22px 22px}
-.mono{font-family:'DM Sans',system-ui,sans-serif;letter-spacing:.1em;text-transform:uppercase;font-weight:500}
-a.mono,button.mono{border-radius:999px}
-section div[style*='border: 1px']{border-radius:20px}
-nav a[style*='background']{border-radius:999px}
-[role=img] div{border-radius:12px}
-.fld{background:#FBF5EC;border:1px solid #D6C2A2;padding:14px;color:#2B1D17;border-radius:12px}
-.fld:focus{outline:none;border-color:#7A1F2B}
-@media (max-width:760px){
-[style*="grid-template-columns"]{grid-template-columns:1fr !important}
-[style*="grid-column: span 2"]{grid-column:auto !important}
-h1{font-size:44px !important} h2{font-size:34px !important}
-[style*="font-size: 96px"]{font-size:48px !important}
-nav{gap:14px !important}
-[style*="padding: 112px"],[style*="padding: 128px"]{padding-top:64px !important;padding-bottom:64px !important}
-}
-</style>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,500..800&amp;family=DM+Sans:opsz,wght@9..40,400..700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
-<div style="font-family: 'DM Sans', system-ui, sans-serif; color: #2B1D17; background: #F3EADB; min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 32px; box-sizing: border-box">
-<div style="max-width: 560px; display: flex; flex-direction: column; gap: 18px">
-<img src="images/logo-wordmark.png" alt="FOOM MEDIA" style="height: 56px; width: auto; align-self: flex-start">
-<p class="mono" style="font-size: 12px; color: #17716D">● Request received</p>
-<h1 style="font-size: 52px; line-height: 1.05">Thanks, we're on it.</h1>
-<p style="color: #6B5446; line-height: 1.6; font-size: 18px">We'll get back to you within [X] working days. Want to talk sooner? Call us on <a href="tel:+31645840688" style="color: #7A1F2B; text-decoration: underline">06 45 84 06 88</a>.</p>
-<a href="index.html" class="mono" style="align-self: flex-start; background: #7A1F2B; color: #FBF5EC; padding: 16px 24px; font-size: 13px">Back to home →</a>
-</div></div>
+<header class="hdr">
+<div class="hdr__in">
+<a class="hdr__logo" href="index.html" aria-label="FOOM MEDIA home"><img src="images/logo-wordmark.png" alt="FOOM MEDIA" width="898" height="335"></a>
+<button class="menu-btn" aria-label="Menu" aria-expanded="false" aria-controls="nav"><span></span><span></span></button>
+<nav class="nav" id="nav" aria-label="Main">
+<a href="index.html#work">Portfolio</a>
+<a href="screen.html">Screen €250</a>
+<a href="index.html#packages">Packages</a>
+<a href="advertisers.html">Advertisers</a>
+<a class="btn" href="index.html#contact">Contact <span class="arr" aria-hidden="true">→</span></a>
+<img class="hdr__mark" src="images/logo-mark.png" alt="" aria-hidden="true" width="850" height="407">
+</nav>
+</div>
+</header>
+<main>
+<section class="sec dots" style="min-height:70vh;display:flex;align-items:center">
+<div class="wrap" style="display:flex;flex-direction:column;gap:26px;max-width:860px">
+<span class="eyebrow rv">Request received</span>
+<h1 class="h-xl split"><span class="ln"><span>Thanks,</span></span><span class="ln"><span class="outline">we're on it.</span></span></h1>
+<p class="lead rv rv-d2">We'll get back to you soon. Want to talk sooner? Call us on <a class="link" href="tel:+31645840688">06 45 84 06 88</a>.</p>
+<div class="hero__ctas rv rv-d3"><a class="btn" href="index.html">Back to home <span class="arr" aria-hidden="true">→</span></a><a class="btn btn--ghost" href="index.html#work">See our portfolio</a></div>
+</div>
+</section>
+</main>
+<footer class="ftr">
+<div class="wrap">
+<div class="ftr__grid">
+<div><img src="images/logo-mark-cream.png" alt="FOOM MEDIA" style="height:52px;width:auto"><p class="ftr__tag">Street screens and social media for local businesses.</p></div>
+<div><h4>Explore</h4><a href="index.html#work">Portfolio</a><a href="index.html#packages">Packages</a><a href="screen.html">Screen €250</a><a href="index.html#network">Screen map</a></div>
+<div><h4>Advertisers</h4><a href="advertisers.html">Advertise with us</a><a href="advertisers.html#pricing">Pricing</a><a href="advertisers.html#request">Request a proposal</a></div>
+<div><h4>Contact</h4><a href="tel:+31645840688">06 45 84 06 88</a><a href="screen.html#request">Request a screen</a></div>
+</div>
+<img class="ftr__big" src="images/logo-wordmark-cream.png" alt="" aria-hidden="true">
+<div class="ftr__bottom"><span>© 2026 FOOM MEDIA</span><span>Made for the street</span></div>
+</div>
+</footer>
+<div class="lb" role="dialog" aria-modal="true" aria-label="Photo viewer"><button class="circ lb__x" aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button><button class="circ lb__p" aria-label="Previous photo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><img alt=""><button class="circ lb__n" aria-label="Next photo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button><p class="lb__c"></p></div>
+<script src="assets/site.js"></script>
 </body>
 </html>
