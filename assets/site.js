@@ -114,9 +114,9 @@
     function drop() {
       if (started) return; started = true;
       window.FOOM_SCREENS.forEach(function (p, k) {
-        var icon = L.divIcon({ className: 'pin', iconSize: [18, 18], html: '' });
+        var icon = L.divIcon({ className: 'pin', iconSize: [18, 18], iconAnchor: [9, 9], html: '<i></i>' });
         var m = L.marker(p, { icon: icon, keyboard: false, title: 'Screen' }).addTo(map);
-        var node = m.getElement(); if (node) node.style.animationDelay = (reduce ? 0 : k * 12) + 'ms';
+        var node = m.getElement(); if (node && node.firstChild) node.firstChild.style.animationDelay = (reduce ? 0 : k * 12) + 'ms';
         m.bindPopup('<strong>Screen in this area</strong><br><span style="color:#6B5446">Approximate location</span>');
       });
     }

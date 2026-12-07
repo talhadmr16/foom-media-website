@@ -222,9 +222,11 @@ ol.why{margin:0;padding:0}
 .mapbox__card b{font-family:var(--display);font-stretch:125%;font-size:44px;line-height:1;color:var(--wine);letter-spacing:-.03em}
 .mapbox__card p{font-size:14px;color:var(--muted)}
 .mapbox__legend{display:flex;align-items:center;gap:8px;font-size:11px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--soft);margin-top:6px}
-.pin{width:18px!important;height:18px!important;margin:-9px 0 0 -9px!important;border-radius:50%;background:var(--wine);border:3px solid var(--paper);box-shadow:0 4px 10px rgba(94,23,33,.45);transition:transform .3s var(--ease);opacity:0;animation:pinIn .6s var(--ease) forwards}
-.pin:hover{transform:scale(1.5);z-index:999!important}
-.pin--legend{position:static;display:inline-block;width:14px!important;height:14px!important;margin:0!important;opacity:1;animation:none;border-width:2px}
+.pin{background:none;border:0}
+.pin i{display:block;width:18px;height:18px;border-radius:50%;background:var(--wine);border:3px solid var(--paper);box-shadow:0 4px 10px rgba(94,23,33,.45);transition:transform .3s var(--ease);opacity:0;animation:pinIn .6s var(--ease) forwards;animation-delay:inherit}
+.pin:hover i{transform:scale(1.5)}
+.pin:hover{z-index:999!important}
+.pin--legend{display:inline-block;width:14px;height:14px;border-radius:50%;background:var(--wine);border:2px solid var(--paper);box-shadow:0 2px 6px rgba(94,23,33,.4)}
 @keyframes pinIn{from{opacity:0;transform:scale(.2)}to{opacity:1;transform:scale(1)}}
 .leaflet-bar{border:0!important;box-shadow:0 10px 24px -12px rgba(43,29,23,.45)!important;border-radius:14px!important;overflow:hidden}
 .leaflet-bar a{width:40px!important;height:40px!important;line-height:40px!important;background:var(--paper)!important;color:var(--wine)!important;border-color:var(--line)!important;font-size:20px!important}
